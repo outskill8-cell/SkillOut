@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillOut | O site ideal para o início da sua jornada no marketing digital</title>
+<meta name="description" content="SkillOut: plataforma educativa de marketing digital, inteligência artificial, produtos digitais, bots e serviços. Aprende a pensar fora do óbvio.">
+<meta property="og:title" content="SkillOut | Marketing digital e IA fora do óbvio">
+<meta property="og:description" content="O site ideal para o início da sua jornada no marketing digital. Criador: Zumar.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1020'/%3E%3Cpath d='M20 44V20h24' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M30 34l16-16M36 18h10v10' fill='none' stroke='%23FF7A1A' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1020;--bg2:#101733;--card:#161D3D;--or:#FF7A1A;--tx:#EEF0F8;--mu:#A2A9C4;--ln:#29335F;--d:'Bricolage Grotesque','Trebuchet MS',Arial,sans-serif;--b:'Figtree','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--b);background:var(--bg);color:var(--tx);line-height:1.65;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--d);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,5vw,2.7rem);margin-bottom:12px}
+.lead{color:var(--mu);max-width:62ch;margin-bottom:30px}
+section{padding:64px 0}
+header{position:sticky;top:0;z-index:30;background:rgba(11,16,32,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--d);font-weight:800;font-size:1.4rem}
+.logo svg{width:34px;height:34px}.logo b{color:var(--or)}
+nav{display:flex;gap:16px;align-items:center;font-size:.88rem;font-weight:500}
+nav a{text-decoration:none;color:var(--mu);white-space:nowrap}nav a:hover,nav a.on{color:var(--or)}
+nav input{background:var(--card);border:1px solid var(--ln);color:var(--tx);border-radius:8px;padding:8px 12px;font:inherit;width:150px}
+.mn{display:none;background:none;border:2px solid var(--or);color:var(--or);border-radius:8px;padding:6px 12px;font:700 .9rem var(--b);cursor:pointer}
+@media(max-width:1180px){.mn{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:16px 20px 22px;border-bottom:1px solid var(--ln);gap:13px;font-size:1rem}nav.open{display:flex}nav input{width:100%}}
+.page{animation:f .35s ease}
+@keyframes f{from{opacity:0;transform:translateY(8px)}}
+.hero{padding:70px 0 76px;border-bottom:1px solid var(--ln)}
+.hero .w{display:grid;gap:40px;grid-template-columns:1.3fr .7fr;align-items:center}
+.hero h1{font-size:clamp(2.3rem,7vw,4.2rem);font-weight:800}
+.hero h1 i{font-style:normal;color:var(--or)}
+.hero p{margin:20px 0 28px;color:var(--mu);max-width:52ch;font-size:1.08rem}
+.mk{width:100%;max-width:300px;justify-self:center}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}.mk{max-width:170px;justify-self:start}}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--or);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--or);color:#1a0d00}
+.phi{background:var(--bg2);border-block:1px solid var(--ln)}
+.q{font-family:var(--d);font-size:clamp(1.4rem,3.4vw,2.1rem);font-weight:800;line-height:1.2;border-left:8px solid var(--or);padding-left:20px;max-width:800px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}
+.c{display:block;text-decoration:none;background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:22px;transition:transform .2s,border-color .2s}
+.c:hover{transform:translateY(-4px);border-color:var(--or)}
+.c svg{width:30px;height:30px;stroke:var(--or);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.c h3{font-size:1.2rem;margin-bottom:6px}.c p{color:var(--mu);font-size:.94rem}
+.ph{padding:54px 0 10px}
+.ph small{color:var(--or);font-weight:700}
+.art{background:var(--card);border:1px solid var(--ln);border-radius:14px;margin-bottom:14px}
+.art summary{cursor:pointer;list-style:none;padding:20px 22px;font-family:var(--d);font-weight:600;font-size:1.2rem;display:flex;justify-content:space-between;gap:14px}
+.art summary::-webkit-details-marker{display:none}
+.art summary::after{content:"+";color:var(--or);font-size:1.6rem;line-height:1}
+.art[open] summary::after{content:"–"}
+.art .bd{padding:0 22px 22px;max-width:72ch}
+.art h4{font-family:var(--d);color:var(--or);margin:16px 0 6px;font-size:1rem}
+.art p,.art li{color:#CBD0E6}
+.art ul{margin-left:20px;display:grid;gap:6px}
+.art .more{display:inline-block;margin-top:16px;color:var(--or);font-weight:700;text-decoration:none}
+.ab{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:26px;max-width:760px;display:grid;gap:14px}
+.cta{background:var(--or);color:#1a0d00;border-radius:24px;padding:50px 22px;text-align:center}
+.cta p{max-width:54ch;margin:12px auto 24px}
+.cta .btn{background:#0B1020;color:#fff;border-color:#0B1020}
+footer{background:#080C19;border-top:1px solid var(--ln);padding:44px 0 26px;color:var(--mu);font-size:.93rem}
+footer .w{display:grid;gap:24px;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h4{color:var(--tx);font-family:var(--d);margin-bottom:8px}
+footer a{display:block;text-decoration:none;margin-bottom:6px}footer a:hover{color:var(--or)}
+.cp{grid-column:1/-1;border-top:1px solid var(--ln);padding-top:16px;font-size:.85rem}
+@media(max-width:800px){footer .w{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w bar">
+<a class="logo" href="#" aria-label="SkillOut, início"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#161D3D"/><path d="M20 44V20h24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 34l16-16M36 18h10v10" fill="none" stroke="#FF7A1A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>Skill<b>OUT</b></a>
+<button class="mn" id="mn" aria-expanded="false" aria-controls="nv">Menu</button>
+<nav id="nv" aria-label="Principal"></nav>
+</div></header>
+<main id="app"></main>
+<footer><div class="w">
+<div><h4>Skill<span style="color:var(--or)">OUT</span></h4><p>Plataforma educativa de marketing digital, IA e desenvolvimento pessoal. O site ideal para o início da sua jornada no marketing digital.</p></div>
+<div><h4>Navegação</h4><a href="#">Início</a><a href="#sobre">Sobre Nós</a><a href="#contacto">Contacto</a></div>
+<div><h4>Categorias</h4><div id="fc"></div></div>
+<div><h4>Contacto</h4><a href="https://wa.me/258853368627" target="_blank" rel="noopener">WhatsApp do Zumar</a><p>Redes sociais: em breve.</p></div>
+<div class="cp"><p>© 2026 SkillOut. Todos os direitos reservados.</p><p style="margin-top:8px">Os conteúdos da SkillOut destinam-se a fins educativos e informativos. Os resultados dependem das competências, estratégias, dedicação, condições de mercado e execução de cada utilizador. Não garantimos resultados financeiros.</p></div>
+</div></footer>
+<script>
+var SQ='';var WA="https://wa.me/258853368627?text="+encodeURIComponent("Olá Zumar, vim da SkillOut e preciso de orientação.");
+var IC=["M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6","M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z","M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8","M3 17l6-6 4 4 8-8M15 7h6v6","M5 8h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zM12 8V4M9 13h.01M15 13h.01","M3 8h18v11H3zM8 8V5h8v3","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15 9l-2 5-5 1 2-5z","M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10c1 1 1 2 1 3h6c0-1 0-2 1-3a6 6 0 0 0-4-10z"];
+var D=[
+{id:"marketing",n:"Marketing Digital",ic:0,d:"Fundamentos, conteúdo, redes sociais, funis e fidelização.",a:[
+{t:"Fundamentos do marketing digital",i:"Marketing digital é fazer a pessoa certa encontrar, entender e confiar na tua oferta, usando canais online.",m:["Define o público e o problema que resolves.","Escolhe um canal principal: Facebook, Instagram ou WhatsApp.","Publica com regularidade e mede o que resulta.","Responde a cada pessoa que interage contigo."],e:"Querer estar em todas as redes ao mesmo tempo.",c:"Domina um canal durante 90 dias antes de abrir outro."},
+{t:"Conteúdo, redes sociais e posicionamento",i:"O conteúdo é a forma de mostrares que sabes. Posicionamento é o lugar que ocupas na cabeça do teu público.",m:["Cria três temas fixos: ensinar, provar e convidar.","Mostra casos reais, com autorização das pessoas envolvidas.","Mantém voz e visual reconhecíveis.","Convida para o WhatsApp, onde a conversa continua."],e:"Publicar só vendas e nunca ensinar nada.",c:"Regra prática: três conteúdos úteis por cada convite à compra."},
+{t:"Funis, anúncios e fidelização",i:"Funil é o caminho de quem te conhece até comprar e voltar a comprar. A psicologia do consumidor explica porque as pessoas hesitam.",m:["Etapas: atenção, interesse, confiança, compra e recompra.","Na redacção, fala do problema do cliente, não do teu produto.","Anúncios pagos: só depois de testar a oferta de forma orgânica, com orçamento pequeno.","Fideliza com suporte rápido, pedidos de opinião e comunidade."],e:"Pagar anúncios para uma oferta que ninguém confirmou.",c:"Decide quanto podes perder no teste antes de gastar."}]},
+{id:"ia",n:"Inteligência Artificial",ic:1,d:"Usar ChatGPT, Claude, Gemini e outras com método e espírito crítico.",a:[
+{t:"Como usar ChatGPT, Claude e Gemini",i:"São ferramentas diferentes que respondem melhor quando recebem contexto. Experimenta mais de uma e compara.",m:["Usa-as para ideias, pesquisa de mercado, estrutura de e-books e calendários de publicação.","Pede descrições de produtos, análise de públicos e planos de divulgação.","Diz sempre o público, o objectivo e o tom.","Ajusta o resultado com a tua experiência."],e:"Copiar a resposta sem ler.",c:"Trata a IA como um assistente júnior: rápido, mas precisa de revisão."},
+{t:"Comandos que podes experimentar",i:"Bons comandos têm papel, contexto e resultado esperado.",m:["Age como consultor de marketing. O meu público é [x] em Moçambique. Dá 10 problemas reais que eles têm.","Cria um calendário de 7 dias de publicações para [nicho], com um tema útil por dia.","Aponta 5 razões pelas quais esta oferta pode falhar e como testá-la em 7 dias.","Reescreve este texto no meu estilo: frases curtas, directo e sem exageros."],e:"Pedidos vagos como: faz um e-book.",c:"Quanto mais contexto deres, menos genérica será a resposta."},
+{t:"Verificar, confrontar e pôr o teu toque",i:"A IA pode errar com muita confiança. Depender dela sem pensar torna o teu trabalho igual ao de todos.",m:["Confirma números, leis e preços em fontes oficiais.","Pede-lhe que discorde de ti e aponte falhas.","Compara com o que conheces da realidade local.","Reescreve com a tua voz antes de publicar."],e:"Aceitar tudo porque a resposta soa convincente.",c:"A IA apoia o pensamento. A decisão final é sempre tua."}]},
+{id:"produtos",n:"Produtos Digitais",ic:2,d:"Como criar, validar, precificar e vender produtos com valor real.",a:[
+{t:"O mito: criar um e-book e esperar vendas",i:"Uma pessoa cria um e-book com IA, publica numa plataforma e espera dinheiro. O problema: ninguém conhece o produto. Publicar não é vender.",m:["Identifica quem poderá precisar dele.","Cria interesse e confiança com conteúdo útil.","Demonstra o valor com amostras e casos.","Divulga e melhora a oferta com o feedback recebido."],e:"Confundir ter um produto com ter um negócio.",c:"O produto é o objecto. O negócio é produto, público, confiança e processo."},
+{t:"Tipos de produto e como validar ideias",i:"Um bom produto resolve um problema, é útil e tem qualidade. Copiar ideias genéricas não é estratégia sustentável.",m:["Tipos: e-books, guias, modelos, cursos e comunidades.","Observa problemas do quotidiano e o que as pessoas perguntam.","Testa com uma versão pequena ou pré-venda antes do produto completo.","Melhora a qualidade com as reacções dos primeiros clientes."],e:"Escrever o produto inteiro antes de falar com ninguém.",c:"Fala com 5 pessoas do público antes de escrever a primeira página."},
+{t:"Preço, plataformas e experiência do cliente",i:"O preço comunica valor. A experiência de compra decide se o cliente volta.",m:["Considera o teu tempo, os custos e o valor para o cliente.","M-Pesa e e-Mola são familiares em Moçambique, mas confirma o processo antes de prometer.","Em plataformas internacionais, confirma se aceitam pagamentos e levantamentos em Moçambique. Não assumas.","Entrega rápida, instruções claras e suporte no WhatsApp."],e:"Prometer um método de pagamento sem o testar.",c:"Faz uma compra de teste, do início ao fim, antes de lançar."}]},
+{id:"estrategias",n:"Estratégias",ic:3,d:"Construir base, analisar promessas de dinheiro e pensar fora do óbvio.",a:[
+{t:"Construir a base em 10 passos",i:"Antes de esperar vendas consistentes, constrói uma base. Exige tempo, consistência e aperfeiçoamento.",m:["Escolhe um público específico.","Identifica problemas reais dele.","Pesquisa o que as pessoas procuram.","Produz conteúdos úteis.","Cria uma identidade reconhecível.","Desenvolve confiança.","Desperta interesse.","Constrói uma comunidade, por exemplo um grupo de WhatsApp.","Apresenta soluções.","Cultiva relações duradouras."],e:"Saltar do passo 1 directamente para o 9.",c:"Facebook para alcance, Instagram para identidade, WhatsApp para conversar e converter."},
+{t:"A realidade dos vídeos de dinheiro",i:"Nem todos os que mostram resultados mentem, mas uma demonstração raramente conta a história toda.",m:["Uma captura de ecrã não prova rentabilidade.","Facturação não é lucro: desconta custos, taxas e tempo.","Muitas demonstrações escondem meses de trabalho prévio.","Os resultados de uma pessoa não garantem os mesmos a outra.","Pede o processo, não só o resultado."],e:"Decidir por emoção diante de uma promessa.",c:"Antes de comprar um método, pergunta: o que não me estão a mostrar?"},
+{t:"Pensar fora do óbvio",i:"Oportunidades aparecem a quem observa o que os outros ignoram.",m:["Observa problemas do dia-a-dia da tua comunidade.","Procura públicos que ainda não têm boas soluções.","Melhora o que já existe em vez de copiar.","Combina ferramentas de forma criativa.","Pesquisa e testa em pequeno antes de investir."],e:"Copiar o que está na moda sem perceber porque funciona.",c:"Local: organizar pedidos de pequenas lojas pelo WhatsApp. Internacional: servir clientes de outros países com a tua competência."}]},
+{id:"bots",n:"Criação de Bots",ic:4,d:"Chatbots e automação para atender melhor e poupar tempo.",a:[
+{t:"O que são bots e como ajudam negócios",i:"Um bot executa tarefas automáticas. Um chatbot conversa com clientes e responde a perguntas frequentes.",m:["Responde a perguntas frequentes e mostra menus.","Regista pedidos e envia lembretes.","Exemplos: loja de roupa com catálogo, salão com marcações, escola com informações.","Identifica as tarefas que repetes todos os dias."],e:"Automatizar um processo que ainda não funciona bem manualmente.",c:"A tarefa que repetes mais de 10 vezes por dia é a melhor candidata."},
+{t:"Limitações, custos e cuidados",i:"Bots poupam tempo, mas têm custos e riscos que convém conhecer.",m:["Custos: desenvolvimento, hospedagem e manutenção.","Algumas plataformas limitam automação não oficial. Lê os termos para não perder contas.","Respeita a privacidade dos clientes.","Deixa sempre uma forma de falar com uma pessoa."],e:"Prometer um bot que faz tudo.",c:"Começa com um bot simples de perguntas frequentes e melhora aos poucos."}]},
+{id:"servicos",n:"Serviços",ic:5,d:"Transformar competências em serviços para pessoas e empresas.",a:[
+{t:"Transformar competências em serviços",i:"Serviços digitais: design gráfico, websites, gestão de redes, conteúdos, edição de vídeo, consultoria, chatbots e automação.",m:["Escolhe a competência que já dominas.","Define o resultado concreto que entregas.","Usa IA para acelerar, não para entregar sem rever.","Foca-te num tipo de cliente."],e:"Oferecer tudo um pouco.",c:"Um serviço claro vende mais do que uma lista de dez."},
+{t:"Clientes, portefólio e preços",i:"Clientes escolhem quem mostra confiança e resultados.",m:["Faz 2 ou 3 trabalhos de exemplo.","Monta um portefólio simples.","Apresenta o serviço: problema, solução, prazo e preço.","Confirma tudo por escrito e comunica com profissionalismo.","Preço justo: horas, custos e valor entregue."],e:"Começar sem combinar o âmbito do trabalho.",c:"Define quantas revisões estão incluídas antes de começar."}]},
+{id:"desenvolvimento",n:"Desenvolvimento",ic:6,d:"Disciplina, aprendizagem contínua e a realidade de Moçambique.",a:[
+{t:"Disciplina e aprendizagem contínua",i:"Quem progride não espera motivação: cria rotina.",m:["Define um horário fixo de estudo.","Regista o que aprendes e testas.","Faz projectos pequenos e termina-os.","Pede feedback e revê a tua semana."],e:"Esperar motivação em vez de criar rotina.",c:"30 minutos por dia durante 90 dias valem mais do que um fim-de-semana intenso."},
+{t:"Moçambique e o mercado internacional",i:"A SkillOut nasce em Moçambique com visão internacional.",m:["Oportunidades: negócios locais precisam de presença online, WhatsApp Business e atendimento rápido.","Limitações: pagamentos internacionais, internet e poder de compra variam. Confirma antes de apostar.","Facebook, Instagram e WhatsApp são canais fortes localmente.","Serviços para o exterior pedem portefólio, inglês e um método de recebimento confirmado."],e:"Assumir que qualquer plataforma paga em Moçambique.",c:"Verifica os termos e o método de levantamento antes de investir."}]}
+];
+var H=[["Marketing Digital","marketing",0,"Fundamentos e canais."],["Inteligência Artificial","ia",1,"Usar a IA com critério."],["Produtos Digitais","produtos",2,"Criar e validar produtos."],["Marketing e Vendas","estrategias",3,"Base, funil e confiança."],["Criação de Bots","bots",4,"Automação para negócios."],["Prestação de Serviços","servicos",5,"Competências em serviços."],["Desenvolvimento Pessoal","desenvolvimento",6,"Disciplina e foco."],["Empreendedorismo Digital","estrategias",7,"Pensar fora do óbvio."]];
+function svg(i){return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+IC[i]+'"/></svg>'}
+function art(x,c,o){return '<details class="art"'+(o?' open':'')+'><summary>'+x.t+'</summary><div class="bd"><p>'+x.i+'</p><h4>Como aplicar</h4><ul>'+x.m.map(function(s){return '<li>'+s+'</li>'}).join('')+'</ul><h4>Erro comum</h4><p>'+x.e+'</p><h4>Conselho</h4><p>'+x.c+'</p><a class="more" href="#'+c.id+'">Mais em '+c.n+'</a></div></details>'}
+var MARK='<svg class="mk" viewBox="0 0 200 200" role="img" aria-label="Seta a sair de uma caixa"><rect x="30" y="50" width="120" height="120" rx="10" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" pathLength="1" style="stroke-dasharray:.62 .1 .28"/><path d="M80 120L165 35M120 35h45v45" fill="none" stroke="#FF7A1A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function home(){return '<div class="hero"><div class="w"><div><h1>Não sigas apenas o que todos fazem. <i>Aprende a pensar fora do óbvio.</i></h1><p>O marketing digital vai muito além de criar um e-book, publicar um produto ou utilizar ferramentas de inteligência artificial. Aprende a desenvolver ideias, construir estratégias, identificar oportunidades e transformar competências em projectos digitais.</p><div class="btns"><a class="btn p" href="#marketing">Começar a aprender</a><a class="btn" href="#areas">Explorar conteúdos</a></div></div>'+MARK+'</div></div>'+
+'<section class="phi"><div class="w"><p class="q">Na SkillOut, acreditamos que o verdadeiro desenvolvimento começa quando deixamos de procurar atalhos e começamos a compreender como as coisas realmente funcionam.</p></div></section>'+
+'<section id="areas"><div class="w"><h2>Áreas de aprendizagem</h2><p class="lead">Conteúdos organizados para quem está a começar e quer entender o porquê de cada passo.</p><div class="g">'+H.map(function(h){return '<a class="c" href="#'+h[1]+'">'+svg(h[2])+'<h3>'+h[0]+'</h3><p>'+h[3]+'</p></a>'}).join('')+'</div></div></section>'+
+'<section><div class="w"><div class="cta"><h2>Precisas de orientação?</h2><p>Tens dúvidas sobre marketing digital ou inteligência artificial? Podes falar directamente com o criador da SkillOut e receber conselhos gratuitamente.</p><a class="btn" href="'+WA+'" target="_blank" rel="noopener">Falar com Zumar no WhatsApp</a></div></div></section>'}
+function cat(c){return '<div class="ph"><div class="w"><small>Categoria</small><h2>'+c.n+'</h2><p class="lead">'+c.d+'</p></div></div><section style="padding-top:20px"><div class="w">'+c.a.map(function(x,i){return art(x,c,i==0)}).join('')+'</div></section>'}
+function sobre(){return '<div class="ph"><div class="w"><small>Sobre Nós</small><h2>Missão e visão</h2></div></div><section style="padding-top:20px"><div class="w"><div class="ab"><p>A SkillOut nasceu de uma ideia simples: ajudar as pessoas a desenvolver competências, compreender o marketing digital e descobrir oportunidades para além daquilo que normalmente lhes é apresentado.</p><p>Não queremos ensinar apenas a criar produtos. Queremos ensinar a pensar, pesquisar, planear, construir, testar e desenvolver estratégias.</p><p>Acreditamos que o verdadeiro progresso começa com conhecimento, disciplina, criatividade e capacidade de pensar fora do óbvio.</p><p>Queremos que cada visitante encontre aqui uma oportunidade para aprender, desenvolver-se e começar a construir o seu próprio caminho no mundo digital.</p><p><b>Criador: Zumar.</b></p></div></div></section>'}
+function contacto(){return '<div class="ph"><div class="w"><small>Contacto</small><h2>Fala com o criador</h2></div></div><section style="padding-top:20px"><div class="w"><div class="cta"><h2>Zumar, criador da SkillOut</h2><p>Precisas de orientação? Tens dúvidas sobre marketing digital ou inteligência artificial? Podes falar directamente com o criador da SkillOut e receber conselhos gratuitamente.</p><a class="btn" href="'+WA+'" target="_blank" rel="noopener">Falar com Zumar no WhatsApp</a></div></div></section>'}
+function busca(q){var t=q.toLowerCase(),r=[];D.forEach(function(c){c.a.forEach(function(x){if((x.t+x.i+x.m.join(' ')+x.e+x.c).toLowerCase().indexOf(t)>-1)r.push(art(x,c,true))})});return '<div class="ph"><div class="w"><small>Pesquisa</small><h2>Resultados para "'+q.replace(/</g,'&lt;')+'"</h2></div></div><section style="padding-top:20px"><div class="w">'+(r.length?r.join(''):'<p class="lead">Nenhum conteúdo encontrado. Tenta outra palavra, por exemplo: IA, bots, preço ou nicho.</p>')+'</div></section>'}
+var N=[["","Início"]].concat(D.map(function(c){return [c.id,c.n]}),[["sobre","Sobre Nós"],["contacto","Contacto"]]);
+var nv=document.getElementById('nv'),mn=document.getElementById('mn'),ap=document.getElementById('app');
+nv.innerHTML=N.map(function(n){return '<a href="#'+n[0]+'" data-r="'+n[0]+'">'+n[1]+'</a>'}).join('')+'<input id="q" type="search" placeholder="Pesquisar" aria-label="Pesquisar conteúdos">';
+document.getElementById('fc').innerHTML=D.map(function(c){return '<a href="#'+c.id+'">'+c.n+'</a>'}).join('');
+function go(){var p=location.hash.replace(/^#\/?/,'').split('/'),r=p[0]||'',h,c,t='SkillOut';
+if(r==='areas'){r='';}
+if(r==='busca'){h=busca(SQ);t='Pesquisa | SkillOut'}
+else if(r==='sobre'){h=sobre();t='Sobre Nós | SkillOut'}
+else if(r==='contacto'){h=contacto();t='Contacto | SkillOut'}
+else if((c=D.filter(function(x){return x.id===r})[0])){h=cat(c);t=c.n+' | SkillOut'}
+else{h=home();r=''}
+ap.innerHTML='<div class="page">'+h+'</div>';document.title=t;
+Array.prototype.forEach.call(nv.querySelectorAll('a'),function(a){a.classList.toggle('on',a.getAttribute('data-r')===r)});
+nv.classList.remove('open');mn.setAttribute('aria-expanded','false');
+if(location.hash==='#areas'){var e=document.getElementById('areas');if(e)e.scrollIntoView()}else{window.scrollTo(0,0)}}
+window.addEventListener('hashchange',go);
+document.getElementById('q').addEventListener('input',function(e){SQ=e.target.value.trim();if(!SQ){location.hash='#inicio';return}if(location.hash==='#busca')go();else location.hash='#busca'});
+mn.addEventListener('click',function(){var o=nv.classList.toggle('open');mn.setAttribute('aria-expanded',o)});
+go();
+</script>
+</body>
+</html>
